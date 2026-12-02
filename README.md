@@ -1,62 +1,29 @@
-# 👋 Hi, I'm Mahmut Efe Cün  
-### Full-Stack Developer • Node.js • Express • SQL • EJS
+# Hi, I'm Mahmut Efe Cün 👋
 
-I'm a full-stack web developer with 6+ years of experience building scalable, modern and clean web applications. I specialize in **Node.js, Express, SQL and EJS**, and I love designing efficient backend architectures as well as intuitive user interfaces.
+I'm a full-stack developer based in Samsun, Türkiye, with **7 years of experience** building web applications. Much of my work starts with a practical question: how can a team see what’s in stock, check a price, or track an order from one screen?
 
-I focus on system design, database structure, real-world problem solving and high-performance development. I enjoy building **SaaS-style applications**, admin panels, API-driven services and production-ready dashboards.
+I build the APIs and SQL databases behind those tools, then design the screens people use every day. I work with Next.js and React for interactive dashboards and with Node.js, Express, and EJS for server-rendered applications.
 
-I continuously work on improving backend architecture, UI/UX quality and building real projects that deliver value. Currently exploring advanced design patterns, Next.js and modern frontend tooling.
+## What I build
 
----
+- [Stock & Inventory Management System](https://github.com/efecun-dev/stok-envanter-yonetim) — an inventory management project built with EJS.
+- **Retail dashboards** for tracking orders, stock levels, and prices across stores.
+- **ERP and CRM applications** that bring customer records and day-to-day operations into one place.
 
-## 🚀 Tech Stack
+## Tools I use
 
-### **Backend**
-- Node.js  
-- Express.js  
-- REST APIs  
-- MySQL / PostgreSQL  
-- Authentication & RBAC  
-- Redis (Caching)  
-- Clean Architecture Principles  
+| Area | Technologies |
+| --- | --- |
+| Frontend | Next.js, React, JavaScript, Tailwind CSS, HTML, CSS, EJS |
+| Backend | Node.js, Express, REST APIs, authentication and role-based access control |
+| Data | PostgreSQL, MySQL, Redis for caching |
+| Deployment and development | Ubuntu, Nginx, PM2, Git, GitHub, Postman, Thunder Client |
 
-### **Frontend**
-- HTML, CSS, JavaScript  
-- React
-- Tailwind CSS  
-- Next.js
+## GitHub stats
 
-### **DevOps & Tools**
-- Git & GitHub  
-- Linux (Ubuntu)  
-- Nginx / Reverse Proxy  
-- PM2  
-- JSON APIs  
-- Postman / Thunder Client  
+![Efe's GitHub stats](https://github-readme-stats.vercel.app/api?username=efecun-dev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
+![Most-used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=efecun-dev&layout=compact&theme=tokyonight&hide_border=true)
 
----
+## Get in touch
 
-## 🛠 Projects I'm Working On
-- **Stock & Inventory Management System**
-- **ERP/CRM Application**
----
-
-## 📈 GitHub Stats
-
-<div align="center">
-  
-![Efe's GitHub Stats](https://github-readme-stats.vercel.app/api?username=efecun-dev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)  
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=efecun-dev&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
-
----
-
-## 📫 Contact Me
-
-- **Email:** mecgithub@gmail.com 
-- **LinkedIn:** Soon...  
-- **Location:** Samsun, Türkiye  
-
-Thanks for visiting my profile! 🚀  
+[LinkedIn](https://www.linkedin.com/in/efecun-dev) · [mecgithub@gmail.com](mailto:mecgithub@gmail.com)
